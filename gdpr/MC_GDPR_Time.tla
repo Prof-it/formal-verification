@@ -19,7 +19,7 @@ MC_MinuteRange == {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17,
 \* All legal bases are now created by events.
 
 \* Dedicated initial event sets for each scenario
-MC_ObervedEventConsentWithdrawn ==
+MC_ObservedEventConsentWithdrawn ==
     {
         [type |-> "GiveConsent",
          time |-> [year|->2025, month|->7, day|->12, hour|->8, minute|->20],
@@ -35,7 +35,7 @@ MC_ObervedEventConsentWithdrawn ==
          data |-> "emaildata"]
     }
 
-MC_ObervedEventValidConsent ==
+MC_ObservedEventValidConsent ==
     {
         [type |-> "GiveConsent",
          time |-> [year|->2025, month|->7, day|->12, hour|->8, minute|->20],
@@ -47,7 +47,7 @@ MC_ObervedEventValidConsent ==
          data |-> "emaildata"]
     }
 
-MC_ObervedEventMissingConsent ==
+MC_ObservedEventMissingConsent ==
     {
         [type |-> "StartProcessing",
          time |-> [year|->2025, month|->7, day|->12, hour|->8, minute|->25],
@@ -56,7 +56,7 @@ MC_ObervedEventMissingConsent ==
     }
 
 
-MC_ObervedEventDeadlineViolation ==
+MC_ObservedEventDeadlineViolation ==
     {
         [type |-> "GiveConsent",
          time |-> [year|->2025, month|->7, day|->12, hour|->8, minute|->20],
@@ -77,7 +77,7 @@ MC_ObervedEventDeadlineViolation ==
     }
 
 \* Scenario: Data breach is reported, but the report is late (deadline violation)
-MC_ObervedEventReportBreachLate ==
+MC_ObservedEventReportBreachLate ==
     {
         [type |-> "GiveConsent",
          time |-> [year|->2025, month|->7, day|->12, hour|->8, minute|->20],
@@ -98,7 +98,7 @@ MC_ObervedEventReportBreachLate ==
     }
 
 \* New scenario: Correct report breach (no deadline violation)
-MC_ObervedEventReportBreachNoViolation ==
+MC_ObservedEventReportBreachNoViolation ==
     {
         [type |-> "GiveConsent",
          time |-> [year|->2025, month|->7, day|->12, hour|->8, minute|->20],

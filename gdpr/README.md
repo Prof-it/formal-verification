@@ -20,7 +20,7 @@ The model checks only the requirements formalised below, over the event history 
 | `TimeUtils.tla` | `TimePoint` records (year, month, day, hour, minute) and their conversion to minutes since 2020-01-01 (`ToMinutes`), with leap years handled in closed form. Also `Before`, `TimeBetween` (inclusive bounds), `Within72Hours`, `MinTime`, `MaxTime`. |
 | `GDPR_Time.tla` | State, event-driven and state-driven actions, `Next`, `Spec`, `TypeInvariant`. |
 | `GDPR_Rules.tla` | The GDPR requirements as safety properties (invariants). |
-| `MC_GDPR_Time.tla` | Concrete constants and the six paper scenarios (`MC_ObervedEvent…`). |
+| `MC_GDPR_Time.tla` | Concrete constants and the six paper scenarios (`MC_ObservedEvent…`). |
 | `MC_*.cfg` | One TLC configuration per scenario: which event set to use and which invariants to check. |
 | `MC_Edge.tla` | Edge-case scenarios used as regression tests (calendar boundaries, re-granted consent, malformed log, simultaneous events). |
 
@@ -107,7 +107,7 @@ java -cp ../tla_modules/tla2tools.jar tlc2.TLC MC_GDPR_Time.tla -config MC_Conse
 TLC exits with a non-zero code when an invariant is violated; for the four violation scenarios this is the expected outcome.
 
 To add a scenario:
-1. Define a new event set in `MC_GDPR_Time.tla`, following the existing `MC_ObervedEvent…` definitions.
+1. Define a new event set in `MC_GDPR_Time.tla`, following the existing `MC_ObservedEvent…` definitions.
 2. Copy a `.cfg` file and point `ObservedEvents` at the new set.
 3. Choose the invariants to check.
 
@@ -123,7 +123,7 @@ To add a scenario:
 python3 tools/check_log.py log.json --jar ../tla_modules/tla2tools.jar
 
 # one of the scenarios in MC_GDPR_Time.tla; keep the counterexamples for trace2tikz
-python3 tools/check_log.py --scenario MC_ObervedEventDeadlineViolation \
+python3 tools/check_log.py --scenario MC_ObservedEventDeadlineViolation \
         --jar ../tla_modules/tla2tools.jar --traces traces/
 
 # whole log in one run (needed for properties that relate several pairs)

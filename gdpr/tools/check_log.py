@@ -5,7 +5,7 @@ Input (one of):
   log.json                       JSON list of events:
                                    {"type": "GiveConsent", "time": "2025-07-12 08:20",
                                     "subject": "erni", "data": "emaildata"}
-  --scenario MC_ObervedEventX    an event set defined in MC_GDPR_Time.tla
+  --scenario MC_ObservedEventX    an event set defined in MC_GDPR_Time.tla
 
 Modes:
   default        one TLC run per (subject, data) pair, run in parallel (--jobs)
@@ -27,7 +27,7 @@ Differences in what is reported:
 
 Usage:
   python3 tools/check_log.py log.json --jar ../tla_modules/tla2tools.jar
-  python3 tools/check_log.py --scenario MC_ObervedEventDeadlineViolation --jar ... --traces out/
+  python3 tools/check_log.py --scenario MC_ObservedEventDeadlineViolation --jar ... --traces out/
   python3 tools/check_log.py log.json --jar ... --no-project --invariants AllProcessingIsLawful
 
 Exit code: 0 all invariants hold, 1 at least one violation, 2 usage or TLC error.

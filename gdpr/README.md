@@ -1,5 +1,7 @@
 # GDPR Temporal Compliance in TLA+
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24662932.svg)](https://doi.org/10.5281/zenodo.24662932) Archived version for the ICC'27 paper (tag `icc2027-camera-ready`).
+
 ## Overview
 
 This directory contains a TLA+ model for checking selected **temporal** GDPR requirements against an observed event history. The requirements are:
@@ -237,7 +239,7 @@ Based on the W3C Community Standard: [w3c.github.io/dpv](https://w3c.github.io/d
 We use the **DPV Ontology** with [Protégé](https://protege.stanford.edu/):
 - **dpv-owl.rdf**: initial ontology for our model
 - **eu-gdpr-owl.rdf**: extended ontology for EU GDPR
-- **dpv-owl-turtle**: Turtle export of our model from Protégé
+- **dpv-owl-turtle.ttl**: Turtle export of our model from Protégé
 
 *Files downloaded June 2025; check [DPV](https://w3c.github.io/dpv/) for updates.*
 
@@ -251,13 +253,13 @@ We use the **DPV Ontology** with [Protégé](https://protege.stanford.edu/):
 
 This repository accompanies the following research contributions:
 
-* **Lu, T., Kneuper, R., John, U. and Beenken, P. (2027).** *A TLA+ Approach to Verifiable Temporal Compliance of Event-Driven Systems: A GDPR Case Study.* International Conference on Internet of Things, Data and Cloud Computing (ICC'27), Oxford, United Kingdom, 22–23 March 2027. **Accepted.**
+* **Lu, T., Kneuper, R., John, U. and Beenken, P. (2027).** *A TLA+ Approach to Verifiable Temporal Compliance of Event-Driven Systems: A GDPR Case Study.* International Conference on Internet of Things, Data and Cloud Computing (ICC'27), Oxford, United Kingdom, 22–23 March 2027. **Accepted.** Code and data: [doi:10.5281/zenodo.24662932](https://doi.org/10.5281/zenodo.24662932).
 
 * **Beenken, P., John, U., Kneuper, R. and Lu, T. (2026).** *Modeling Time-Dependent Rules in Data Protection Law for Automated Compliance Checking.* Post-Proceedings of the 2nd Workshop on Intelligent Digitalization, Évora, Portugal. Camera-ready.
 
 ```bibtex
 @inproceedings{lu2027tla,
-  author    = {Tianxiang Lu and Ralf Kneuper and Udo John and Peter Beenken},
+  author    = {Tianxiang Lu and Ralf Kneuper and Ulrich John and Petra Beenken},
   title     = {A TLA+ Approach to Verifiable Temporal Compliance of Event-Driven Systems: A GDPR Case Study},
   booktitle = {Proceedings of the International Conference on Internet of Things, Data and Cloud Computing (ICC'27)},
   year      = {2027},
@@ -266,8 +268,17 @@ This repository accompanies the following research contributions:
   month     = mar,
   day       = {22--23}
 }
+@misc{lu2026gdprtla_code,
+  author    = {Tianxiang Lu},
+  title     = {{GDPR} Temporal Compliance in {TLA+}: Model, Scenarios and Tools ({ICC'27} Camera-Ready Version)},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {icc2027-camera-ready},
+  doi       = {10.5281/zenodo.24662932},
+  url       = {https://doi.org/10.5281/zenodo.24662932}
+}
 @inproceedings{beenken2026modeling,
-  author    = {Beenken, Philipp and John, Uwe and Kneuper, Ralf and Lu, Tianxiang},
+  author    = {Beenken, Petra and John, Ulrich and Kneuper, Ralf and Lu, Tianxiang},
   title     = {Modeling Time-Dependent Rules in Data Protection Law for Automated Compliance Checking},
   booktitle = {Post-Proceedings of the 2nd Workshop on Intelligent Digitalization},
   year      = {2026},

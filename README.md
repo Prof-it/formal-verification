@@ -323,7 +323,7 @@ This repository accompanies the following research contributions. Please cite th
 | `tla_modules/` (P2P, IoT, blockchain, quantum models) | Lu (2026), Springer book chapter — see below |
 | `tla_modules/` (`AnomalyAlertModel`, `MainCheckRefinement*`, `run_tlc_validation.sh`) | Lu (2026), IEEE SmartNets — see below |
 | [`agentic_loop/`](agentic_loop/) | Lu (2026), IEEE ETECOM — citation in [`agentic_loop/README.md`](agentic_loop/README.md) |
-| [`gdpr/`](gdpr/) | Lu, Kneuper, John, Beenken (2027), ICC'27 — accepted, citation will follow |
+| [`gdpr/`](gdpr/) | Lu, Kneuper, John, Beenken (2027), ICC'27 — citation in [`gdpr/README.md`](gdpr/README.md) |
 
 ### Formal Verification in Modern Technologies (Springer, 2026)
 

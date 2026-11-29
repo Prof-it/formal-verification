@@ -62,7 +62,6 @@ states/*
 
 gdpr/*.md
 gdpr/*.tex
-gdpr/trace2vis/__pycache__/*
 
 
 # Agentic Loop files

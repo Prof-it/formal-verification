@@ -247,16 +247,6 @@ We use the **DPV Ontology** with [Protégé](https://protege.stanford.edu/):
 
 ***
 
-## Legacy: `trace2vis/`
-
-`trace2vis/` contains the earlier Mermaid-based visualisation, kept for reference and no longer maintained:
-- `trace2mermaid_llm.py` generates the chart with an LLM, so its output is not deterministic.
-- `trace2mermaid.py` does not currently run.
-
-Use `trace2tikz/` for figures derived from TLC traces.
-
-***
-
 ## 📚 Publications
 
 This repository accompanies the following research contributions:

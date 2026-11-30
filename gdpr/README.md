@@ -253,7 +253,7 @@ We use the **DPV Ontology** with [Protégé](https://protege.stanford.edu/):
 
 This repository accompanies the following research contributions:
 
-* **Lu, T., Kneuper, R., John, U. and Beenken, P. (2027).** *A TLA+ Approach to Verifiable Temporal Compliance of Event-Driven Systems: A GDPR Case Study.* International Conference on Internet of Things, Data and Cloud Computing (ICC'27), Oxford, United Kingdom, 22–23 March 2027. **Accepted.** Code and data: [doi:10.5281/zenodo.24662932](https://doi.org/10.5281/zenodo.24662932).
+* **Lu, T., Kneuper, R., John, U. and Beenken, P. (2027).** *A TLA+ Approach to Verifiable Temporal Compliance of Event-Driven Systems: A GDPR Case Study.* International Conference on Internet of Things, Data and Cloud Computing (ICC'27), Oxford, United Kingdom, 22–23 March 2027. **Accepted.** Accepted manuscript (open access): [IU Repository](https://repository.iu.org/handle/123456789/4310). Code and data: [doi:10.5281/zenodo.24662932](https://doi.org/10.5281/zenodo.24662932).
 
 * **Beenken, P., John, U., Kneuper, R. and Lu, T. (2026).** *Modeling Time-Dependent Rules in Data Protection Law for Automated Compliance Checking.* Post-Proceedings of the 2nd Workshop on Intelligent Digitalization, Évora, Portugal. Camera-ready.
 
@@ -265,6 +265,7 @@ This repository accompanies the following research contributions:
   year      = {2027},
   address   = {Oxford, United Kingdom},
   note      = {Accepted},
+  url       = {https://repository.iu.org/handle/123456789/4310},
   month     = mar,
   day       = {22--23}
 }

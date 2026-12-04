@@ -9,7 +9,7 @@
 
 This subproject implements a **skill-mediated, verifier-in-the-loop workflow** for repairing LLM-generated TLA+ specifications, as introduced and evaluated in the companion paper:
 
-> **Lu, T. (2026)**. _Verifier-Guided Repair of LLM-Generated TLA+ Specifications: A Skill-Mediated Agentic Loop for NASA DDMR-26._ IEEE ETECOM 2026, Paris, France. arXiv: _(link added on announcement)_.
+> **Lu, T. (2026)**. _Verifier-Guided Repair of LLM-Generated TLA+ Specifications: A Skill-Mediated Agentic Loop for NASA DDMR-26._ IEEE ETECOM 2026, Paris, France. [arXiv:2612.04376](https://arxiv.org/abs/2612.04376).
 
 The workflow combines LLM-based generation from natural-language requirements with TLC model checking, a single bounded repair attempt guided by TLC diagnostics and reusable repair skills, and an architecture for human-approved synthesis of new repair skills. The reported study is a **pilot**: one requirement, one LLM (GPT-4o), one repair attempt, a persistent order-dependent skill registry, and no no-skill control.
 
@@ -132,7 +132,7 @@ PYTHONPATH=src python -m agentic_loop.compare_cli \
 
 This repository accompanies:
 
-**Lu, T. (2026).** _Verifier-Guided Repair of LLM-Generated TLA+ Specifications: A Skill-Mediated Agentic Loop for NASA DDMR-26_. In: _2026 IEEE International Conference on Emerging Trends in Engineering and Computing (ETECOM)_, Paris, France, 26–27 October 2026. To appear in IEEE Xplore.
+**Lu, T. (2026).** _Verifier-Guided Repair of LLM-Generated TLA+ Specifications: A Skill-Mediated Agentic Loop for NASA DDMR-26_. In: _2026 IEEE International Conference on Emerging Trends in Engineering and Computing (ETECOM)_, Paris, France, 26–27 October 2026. To appear in IEEE Xplore. Preprint: [arXiv:2612.04376](https://arxiv.org/abs/2612.04376).
 
 ```bibtex
 @inproceedings{lu2026verifier,
@@ -142,6 +142,9 @@ This repository accompanies:
   year      = {2026},
   address   = {Paris, France},
   month     = oct,
-  note      = {to appear in IEEE Xplore}
+  note      = {to appear in IEEE Xplore},
+  eprint        = {2612.04376},
+  archivePrefix = {arXiv},
+  doi       = {10.48550/arXiv.2612.04376}
 }
 ```
